@@ -1,0 +1,10 @@
+# Ignore the virtual environment folder (keeps libraries out of your repo)
+.venv/
+cmake-build-debug/
+cmake-build-release/
+
+# Ignore local raw data files
+server.log
+
+# Ignore OS-specific files
+.DS_Store
